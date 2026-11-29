@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>Campus Lost & Found</h2>
+    <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="report.html">Report Item</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </div>
+</nav>
+
+<main class="container">
+    <h1>Welcome to Your Dashboard</h1>
+    <p style="margin-top:12px;">
+        Help your campus community find missing belongings.
+    </p>
+
+    <section class="card-grid">
+        <div class="card">
+            <h3>Report Lost Item</h3>
+            <p>Submit details about an item you have lost.</p>
+            <a href="report.html?type=Lost" class="btn">Report Lost</a>
+        </div>
+
+        <div class="card">
+            <h3>Report Found Item</h3>
+            <p>Help another student recover their belongings.</p>
+            <a href="report.html?type=Found" class="btn">Report Found</a>
+        </div>
+    </section>
+
+    <h2 style="margin-top:35px;">Recent Reports</h2>
+    <div id="itemsList" class="card-grid">
+        <p>Loading reports...</p>
+    </div>
+</main>
+
+<script src="js/auth.js"></script>
+<script src="js/items.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

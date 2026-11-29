@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Item</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>Campus Lost & Found</h2>
+    <div class="nav-links">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#" id="logoutBtn">Logout</a>
+    </div>
+</nav>
+
+<div class="form-card">
+    <h2>Report an Item</h2>
+
+    <form id="itemForm">
+        <div class="form-group">
+            <label for="type">Report Type</label>
+            <select id="type" required>
+                <option value="Lost">Lost Item</option>
+                <option value="Found">Found Item</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="itemName">Item Name</label>
+            <input type="text" id="itemName" required>
+        </div>
+
+        <div class="form-group">
+            <label for="description">Description</label>
+            <textarea id="description" rows="4" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="location">Location</label>
+            <input type="text" id="location" required>
+        </div>
+
+        <div class="form-group">
+            <label for="date">Date Lost/Found</label>
+            <input type="date" id="date" required>
+        </div>
+
+        <button type="submit" class="btn">Submit Report</button>
+        <p id="itemMessage" class="message"></p>
+    </form>
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/items.js"></script>
+
+</body>
+</html>
