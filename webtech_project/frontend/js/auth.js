@@ -1,5 +1,4 @@
-
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://campus-lost-and-found-portal-u36c.onrender.com/api';
 
 function getToken() {
     return localStorage.getItem('token');

@@ -21,27 +21,48 @@
     <h2>Report an Item</h2>
 
     <form id="itemForm">
+
         <div class="form-group">
             <label for="type">Report Type</label>
             <select id="type" required>
-                <option value="Lost">Lost Item</option>
-                <option value="Found">Found Item</option>
+                <option value="">Select Report Type</option>
+                <option value="lost">Lost Item</option>
+                <option value="found">Found Item</option>
             </select>
         </div>
 
         <div class="form-group">
             <label for="itemName">Item Name</label>
-            <input type="text" id="itemName" required>
+            <input type="text" id="itemName"
+                   placeholder="Enter item name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="category">Category</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Books">Books</option>
+                <option value="ID Cards">ID Cards</option>
+                <option value="Bags">Bags</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Accessories">Accessories</option>
+                <option value="Other">Other</option>
+            </select>
         </div>
 
         <div class="form-group">
             <label for="description">Description</label>
-            <textarea id="description" rows="4" required></textarea>
+            <textarea id="description" rows="4"
+                      placeholder="Describe the item"
+                      required></textarea>
         </div>
 
         <div class="form-group">
             <label for="location">Location</label>
-            <input type="text" id="location" required>
+            <input type="text" id="location"
+                   placeholder="Where was it lost or found?"
+                   required>
         </div>
 
         <div class="form-group">
@@ -49,8 +70,12 @@
             <input type="date" id="date" required>
         </div>
 
-        <button type="submit" class="btn">Submit Report</button>
+        <button type="submit" class="btn">
+            Submit Report
+        </button>
+
         <p id="itemMessage" class="message"></p>
+
     </form>
 </div>
 
